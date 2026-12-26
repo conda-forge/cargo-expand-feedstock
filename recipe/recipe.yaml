@@ -1,6 +1,6 @@
 context:
   name: cargo-expand
-  version: "1.0.130"
+  version: "1.0.131"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/dtolnay/${{ name }}/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 0b76148a916ea2af5ccd62d259aee5501b99726e9052a1db017ab1763893ecc9
+  sha256: 1fbff1fb93f708df48b216fe66e51e84d7c9af0d3e243e9a27e96a3c727c98bc
 
 build:
   number: 0
